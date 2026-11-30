@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fu-lab-writing"
+  short_description: "按 Fu 实验室风格撰写和润色英文科技论文，保留数据与结论的原意"
+  default_prompt: "请用 $fu-lab-writing 润色下面的英文结果段，保留数据、比较对象和结论的限定条件。"

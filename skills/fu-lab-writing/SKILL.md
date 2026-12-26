@@ -7,6 +7,8 @@ description: "Draft and revise English scientific manuscripts in the Fu lab styl
 
 Match the requested scope. Write in English unless the user specifies another language. Preserve the authors’ meaning, measurements, units, comparison groups, citations, and degree of certainty. Flag ambiguities that change the science. Apply the patterns below where the source supports them. The examples illustrate phrasing only.
 
+When revising from comments or comparing drafts, consult the [before-and-after examples](references/revision-examples.md). Find the closest writing problem, identify what the reader needs to know, and apply the principle using the current manuscript’s evidence.
+
 ## Frame the question and answer it
 
 - Name the central question or relationship in the title. In the Abstract, identify the cases studied, the new contribution, the decisive comparison, and the conditions under which the finding holds.

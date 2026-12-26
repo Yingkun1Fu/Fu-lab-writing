@@ -1,6 +1,6 @@
 ---
 name: fu-lab-writing
-description: "Draft and revise English scientific manuscripts in the Fu lab style. Use for 英文科技论文润色, revising a manuscript from review comments, rewriting Methods or Results, or clarifying figure captions while preserving scientific meaning."
+description: "Draft and revise English scientific manuscripts in the Fu lab style. Use for 英文科技论文润色, structuring an Introduction, revising a manuscript from review comments, rewriting Methods or Results, or clarifying figure captions while preserving scientific meaning."
 ---
 
 # Fu-lab-writing
@@ -12,8 +12,16 @@ When revising from comments or comparing drafts, consult the [before-and-after e
 ## Frame the question and answer it
 
 - Name the central question or relationship in the title. In the Abstract, identify the cases studied, the new contribution, the decisive comparison, and the conditions under which the finding holds.
-- Open the Introduction with a field observation or physical principle. Explain why it matters and what prior work leaves unresolved. Credit the original method at first use and describe its limits through specific assumptions or missing inputs. End with the question and what the present study adds, such as a field observation, an input estimate, or a test of a prediction.
 - Open each short paragraph with its main idea. Give each sentence one main point. Lead with familiar information and put the point of emphasis near the end. Pick up that point in the next sentence when it advances the argument.
+
+## Build the Introduction around a question
+
+When drafting or revising an Introduction, use the [paragraph examples and writing guide](references/introduction.md). Match the structure to the study.
+
+- Start with a field observation, a physical relationship or a quantity engineers need to estimate. Define an unfamiliar term through what someone measures. Explain why the observation or estimate matters.
+- Give each literature paragraph one purpose. Credit the original method at first use. Name the data or assumption and state what the authors found. Carry the key term or finding into the next paragraph.
+- Identify the missing input, untested assumption or interval the data did not cover. Explain how it affects the estimate or decision. Turn that limitation into a question about a quantity, time interval or comparison.
+- Close with the cases, the work you did and the comparison that answers each question. Distinguish the method you adopted from what you added. Keep the objectives in the order the reader will encounter them.
 
 ## Explain what the test can resolve
 

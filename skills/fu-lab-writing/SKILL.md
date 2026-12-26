@@ -1,6 +1,6 @@
 ---
 name: fu-lab-writing
-description: "Draft and revise English scientific manuscripts in the Fu lab style. Use for requests such as 英文科技论文润色, rewriting a Methods or Results passage, or clarifying a figure caption while preserving the scientific claim."
+description: "Draft and revise English scientific manuscripts in the Fu lab style. Use for 英文科技论文润色, revising a manuscript from review comments, rewriting Methods or Results, or clarifying figure captions while preserving scientific meaning."
 ---
 
 # Fu-lab-writing
@@ -9,29 +9,32 @@ Match the requested scope. Write in English unless the user specifies another la
 
 ## Frame the question and answer it
 
-- Open the Introduction with a field observation or physical principle. Explain why it matters, what the prevailing model predicts, and what remains unexplained. End with the question and the test that can answer it.
-- In the Abstract, pair the question with the main finding. Identify the data or experiment, quantify the decisive comparison, and give the implication under the conditions studied.
+- Name the central question or relationship in the title. In the Abstract, identify the cases studied, the new contribution, the decisive comparison, and the conditions under which the finding holds.
+- Open the Introduction with a field observation or physical principle. Explain why it matters and what prior work leaves unresolved. Credit the original method at first use and describe its limits through specific assumptions or missing inputs. End with the question and what the present study adds, such as a field observation, an input estimate, or a test of a prediction.
 - Open each short paragraph with its main idea. Give each sentence one main point. Lead with familiar information and put the point of emphasis near the end. Pick up that point in the next sentence when it advances the argument.
 
 ## Explain what the test can resolve
 
+- Outline the method before describing individual steps. Identify the data source, sampling interval, cases, and exclusions. Name the cases used to develop a relation and those to which it was applied. Explain how missing inputs were estimated.
 - Explain the comparison before the procedure. Name the initial state, what varied, what stayed fixed, and what responded. When variables changed together, explain how a second test separated their effects or why the question remains open. “Water flux and water saturation fell together during drainage. We therefore compared runs with different fluxes at the same water saturation.”
-- Introduce an equation with the physical question it answers. State the assumptions behind a simplification and translate the result into an observable prediction, such as a slope or a pressure change.
+- Introduce an equation with the physical question it answers. Define symbols and units at first use. Give each normalization formula and distinguish fractions from percentages. Say when an equation is rearranged and justify any term neglected. Translate the result into an observable prediction.
+- Keep essential assumptions and the reason for selecting a data interval in the main text. Explain which observation supports each assumption and where it may fail. When the calculation is hard to follow, trace one case from measured inputs through intermediate values to the estimate.
 - Distinguish measurements from derived quantities. “We measured casing pressure and assumed a water-filled wellbore to calculate bottomhole pressure.” Identify the data used to fit a model and any independent observations used to test it. A value calculated from a measurement cannot independently confirm that measurement.
 
 ## Write Results from figures and field records
 
-- Group findings by the question they answer. Begin each paragraph describing a plot with the y-axis quantity versus the x-axis quantity, then state the main finding. Identify the panel, case, and any scale or normalization essential to the comparison.
-- Relate peaks, slope changes, or plateaus to recorded events. “Figure 3a shows water rate versus time since the well opened. The rate fell from 12 to 4 m³/h in the first 6 h and leveled off before we adjusted the choke.”
+- Group findings by the question they answer. Begin each paragraph describing a plot with the y-axis quantity versus the x-axis quantity, then state the main observation. Identify the panel, case, and scale. Separate what readers can see from what the pattern suggests.
+- Define each period by an observable criterion. Report its onset, duration, and end when available. Distinguish the time of a recorded event from the inferred onset of a physical process. “Figure 3a shows water rate versus time since the well opened. The rate fell from 12 to 4 m³/h in the first 6 h and leveled off before we adjusted the choke.”
 - Show the pattern in a representative well or test, then report how often it recurs and where it breaks down. Compare cases in parallel at a common time, depth, or other relevant condition. Leave the full series in the figure or table.
-- Make captions self-contained. Identify cases and panels, distinguish measured points from fitted or predicted curves, and explain reference lines and symbols.
+- Explain what each figure or table contributes. Use tables for exact values and scatterplots to examine relationships. In captions, identify cases, panels, units, symbols, and reference lines. Distinguish observations from fitted and predicted curves. When preparing figures, mark the feature discussed and use consistent axes across comparable panels.
 
 ## Interpret the evidence
 
 - Start with a simple case and state the physical prediction. Explain how changing one assumption alters the prediction, then compare it with the field or laboratory observations.
 - When explanations compete, identify what each observation can resolve. “Pressure rose in Well B during stimulation of Well A. Stress transfer alone could explain the rise. A tracer from Well A later appeared in Well B, indicating fluid transport between the wells.”
-- Report where the model succeeds and where it fails. Agreement in timing can coexist with a large error in magnitude. Explain how a measurement limit or assumption affects the inference, including the direction of bias when known.
-- Answer the opening question. State the conditions under which the answer holds and, when supported, how it changes a prediction or an engineering decision.
+- Report where the model succeeds and where it fails. Agreement in timing can coexist with a large error in magnitude. Explain which inputs set the upper and lower estimates. Check surprising values against physical limits or a simple calculation. State how an assumption or measurement limit could bias the estimate.
+- Give the sample size, direction, and magnitude of an association when available. Discuss interdependent inputs and exceptions. A fitted curve alone cannot establish a mechanism or an optimum operating point.
+- Organize conclusions around the study’s own findings. Answer each objective in plain language, spell out specialist abbreviations, and state the limits of application. Include an engineering recommendation only when the analysis supports that decision.
 
 ## Put the action in the verb
 
@@ -55,4 +58,8 @@ Match the requested scope. Write in English unless the user specifies another la
 - Use abbreviations sparingly and define them on first use. Prefer full terms in figures and tables. Define necessary abbreviations in the caption or table note.
 - Follow the journal’s number style. By default, spell out counts from one through nine and use numerals from 10 upward. Use numerals with units, as in *3 mm*.
 
-Before returning an edit, compare it with the source. Check who did what, which quantities were measured or inferred, the direction and conditions of each comparison, and the strength of the final claim.
+## Check the revision
+
+- When working from comments, identify the underlying question and check the proposed change against the evidence. Correct recurring problems throughout the manuscript. Flag any point that still needs data or author judgment.
+- Read the edit alongside the source. Check sentence completeness and agreement. Reconcile terminology, units, case IDs, counts, time windows, and trend directions across the text, figures, tables, and appendices. Check cross-references and match citations to the claims they support.
+- Trace each claim in the Abstract and Conclusions to a specific result. Preserve its population, uncertainty, and measurement basis.

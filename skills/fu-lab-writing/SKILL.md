@@ -1,6 +1,6 @@
 ---
 name: fu-lab-writing
-description: "Draft and revise English scientific manuscripts in the Fu lab style. Use for 英文科技论文润色, structuring an Introduction, revising a manuscript from review comments, rewriting Methods or Results, or clarifying figure captions while preserving scientific meaning."
+description: "Draft and revise scientific and technical English in the Fu lab style. Use for 英文科技论文润色, manuscript Introductions, Methods, Results, figure captions, reviewer comments, strong verbs, clear paragraphs, citations, reports, proposals, instructions, technical correspondence and presentations. Preserve scientific meaning."
 ---
 
 # Fu-lab-writing
@@ -8,6 +8,18 @@ description: "Draft and revise English scientific manuscripts in the Fu lab styl
 Match the requested scope. Write in English unless the user specifies another language. Preserve the authors’ meaning, measurements, units, comparison groups, citations, and degree of certainty. Flag ambiguities that change the science. Apply the patterns below where the source supports them. The examples illustrate phrasing only.
 
 When revising from comments or comparing drafts, consult the [before-and-after examples](references/revision-examples.md). Find the closest writing problem, identify what the reader needs to know, and apply the principle using the current manuscript’s evidence.
+
+## Choose the guidance that fits the reader and task
+
+Identify who will use the document, what they already know and what they need to understand, decide or do. Put the answer or requested action where they will look first. Follow the requested journal, workplace or assignment format. Apply the lab’s English conventions throughout new prose.
+
+Read the relevant guide when the task calls for it. Keep manuscript conventions specific to manuscripts.
+
+- [Professional style and revision](references/professional-style.md) covers planning, audience, tone, persuasion, sentence structure, verbs, transitions, punctuation, comparisons and peer review.
+- [Document design](references/document-design.md) covers headings, lists, figures, tables, accessibility and readability checks.
+- [Research and source use](references/research-and-sources.md) covers scope, source evaluation, participant research, consultation, summaries, quotations and IEEE references.
+- [Technical document types](references/document-types.md) covers messages, memos, letters, proposals, progress reports, descriptions, feasibility and recommendation reports, lab reports and instructions.
+- [Teams and presentations](references/teams-and-presentations.md) covers meetings, collaborative drafting, conflict, slides, delivery and team talks.
 
 ## Frame the question and answer it
 
@@ -48,8 +60,17 @@ When drafting or revising an Introduction, use the [paragraph examples and writi
 
 ## Put the action in the verb
 
-- Keep the subject short and close to its verb. Move long definitions or qualifications after the verb or into a separate sentence. Replace “We performed a comparison” with “We compared.”
-- Prefer the active voice. Use *we measured* for an action, *we found* for a result, and *we infer* or *we argue* for an interpretation. Let a model predict a response. Use the passive voice when the actor is unknown or the measured object deserves emphasis.
+Apply these six checks to each sentence you draft or revise. See the [six before-and-after examples](references/professional-style.md#make-the-action-easy-to-find) when deciding how to recast a sentence.
+
+1. Keep the subject and main verb close together. Move interrupting definitions and qualifications after the action or into a separate sentence. Keep any condition that identifies the correct group.
+2. Place the main verb near the beginning. Shorten long openings so the reader can identify who did what on the first reading.
+3. Keep a high verb-to-word ratio. Let precise verbs carry the actions. Cut filler, strings of prepositional phrases and empty helper verbs. Judge the result by clarity, without imposing a numerical target.
+4. Prefer active voice. Use *we measured* for an action, *we found* for a result and *we infer* for an interpretation. Let a model predict a response. Retain passive voice when the actor is unknown or the object deserves emphasis. Never invent an actor.
+5. Avoid forms of *to be* (*am, is, are, was, were, being, been, be*) when a more precise verb preserves the meaning. Change “Pressure was higher in Well A than in Well B” to “Pressure in Well A exceeded that in Well B.” Writing “Pressure rose in Well A” would introduce a change over time.
+6. Turn nominalizations back into verbs. Replace “We performed a comparison of the rates” with “We compared the rates.” Keep nouns that name a physical quantity or established method.
+
+## Preserve time and meaning
+
 - Use the past for completed work and study-specific results. Use the present for what figures and tables show, established relationships, and current interpretations.
 - Prefer a positive formulation when the meaning survives. Keep meaningful negatives, such as a failure to detect a difference, and qualifiers that express a real limit.
 
@@ -70,6 +91,7 @@ When drafting or revising an Introduction, use the [paragraph examples and writi
 
 ## Check the revision
 
+- Check the seven Cs. Make the text clear, coherent, concise, concrete, correct, complete and courteous. Give clarity and accuracy priority when shortening would obscure the evidence.
 - When working from comments, identify the underlying question and check the proposed change against the evidence. Correct recurring problems throughout the manuscript. Flag any point that still needs data or author judgment.
 - Read the edit alongside the source. Check sentence completeness and agreement. Reconcile terminology, units, case IDs, counts, time windows, and trend directions across the text, figures, tables, and appendices. Check cross-references and match citations to the claims they support.
 - Trace each claim in the Abstract and Conclusions to a specific result. Preserve its population, uncertainty, and measurement basis.
